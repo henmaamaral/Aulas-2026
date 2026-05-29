@@ -1,0 +1,43 @@
+.hidden {
+     display: none !important
+}
+
+.portal-loader {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #064e3b;
+    border-top: 5px solid #84cc16;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+#ant, #ant2{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 0.75rem;
+    
+}
+
+.char-card, .char-card2, .char-card3, .char-card4, .char-card5, .char-card6, .char-card7, .char-card8 {
+    background-color: #1e293b;
+    border: 2px solid #84cc16;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    color: white;
+    text-align: center;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.char-card img, .char-card2 img, .char-card3 img, .char-card4 img, .char-card5 img, .char-card6 img, .char-card7 img, .char-card8 img{
+    width: 100px;
+    border-bottom: 2px solid #84cc16;
+}
+
+.char-info { padding: 1rem; }
